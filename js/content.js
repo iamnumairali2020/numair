@@ -21,7 +21,7 @@
 
 const SITE = {
   name: "Numair Ali",
-  tagline: "Founder of [Tezuro](https://tezuro.com/) · Data systems and analytics",
+  tagline: "Founder & Lead Data Engineer @ [Tezuro Data Company](https://tezuro.com/) | AWS, Apache Spark, Git",
   statement: "Enterprise-grade data infrastructure shouldn’t belong only to enterprises.",
   footer: "© 2026 Numair Ali"
 };
@@ -64,14 +64,14 @@ const SECTIONS = [
     intro: "I write about the ideas behind Tezuro: how data should be organized, and what it takes to make it useful.",
     items: [
       {
-        title: "Beyond Bronze, Silver, and Gold",
-        url: "https://medium.com/@numairali",
-        text: "Where the medallion architecture falls short, and what comes next."
+        title: "Beyond Bronze, Silver, and Gold: Reinventing the Medallion Architecture for AI-Powered Analytics",
+        url: "https://numairali.medium.com/beyond-bronze-silver-and-gold-reinventing-the-medallion-architecture-for-ai-powered-analytics-bd2596269b3a?sharedUserId=numairali",
+        text: "The Medallion Architecture: What Happens when AI Is the Consumer | Why the traditional medallion architecture needs contextual metadata."
       },
       {
-        title: "Going Beyond Lineage",
-        url: "https://medium.com/@numairali",
-        text: "Why knowing where data came from isn’t the same as knowing what it means."
+        title: "Going Beyond Lineage: Transformational Metadata Answers The Why.",
+        url: "https://numairali.medium.com/going-beyond-lineage-transformational-metadata-answers-why-54b4714ddc03?sharedUserId=numairali",
+        text: "Bridging the Gap: Contextual Data Intelligence | A breakdown of why schema-only DAGs limit agents and how contextual metadata solves it."
       }
     ],
     more: { label: "More on Medium", url: "https://medium.com/@numairali" }
@@ -82,7 +82,7 @@ const SECTIONS = [
     id: "about",
     heading: "About",
     paragraphs: [
-      "I’m the founder of Tezuro and I work across the data stack, from storage and query engines to analytics. I’m studying Computer Science at McMaster University in the Faculty of Engineering. Before Tezuro, I built and ran a digital media business that grew to 120,000 monthly impressions."
+      "As the Founder and Lead Data Engineer at Tezuro Data Company, I focus on creating robust data infrastructures for small and medium-sized businesses, leveraging my expertise in Amazon Web Services (AWS), Apache Spark, and Git. This role allows me to combine technical skills with entrepreneurial vision to deliver impactful solutions. \n Currently pursuing a Bachelor of Science in Computer Science at McMaster University, expected to graduate in 2026, I am driven by a passion for innovating data engineering practices. My academic foundation, coupled with practical experience, positions me to contribute meaningfully to advancing data-centric technologies."
     ]
   },
 
@@ -95,7 +95,11 @@ const SECTIONS = [
     links: [
       { label: "LinkedIn", url: "https://www.linkedin.com/in/alinumair" },
       { label: "Medium", url: "https://medium.com/@numairali" },
-      { label: "Tezuro", url: "https://tezuro.com/" }
+      { label: "Tezuro", url: "https://tezuro.com/" },
+      { label: "GitLab", url: "https://gitlab.com/iamnumairali2020/" },
+      { label: "GitHub", url: "https://github.com/iamnumairali2020" },
+      { label: "Wellfound", url: "https://wellfound.com/u/numairali" },
+      { label: "Crunchbase", url: "https://www.crunchbase.com/person/numair-ali" },
     ]
   }
 
