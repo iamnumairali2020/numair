@@ -1,0 +1,189 @@
+/* ======================= DESIGN (edit freely) ======================= */
+:root {
+  /* Light theme colors */
+  --bg: #f6f5f1;        /* page background */
+  --ink: #14181c;       /* main text */
+  --muted: #5c6468;     /* secondary text */
+  --line: #d8d7d0;      /* thin divider lines */
+  --accent: #17345c;    /* links */
+
+  /* Type */
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --size-body: 1.2rem;
+  --size-name: clamp(3rem, 11vw, 5.6rem);   /* your name */
+  --size-statement: clamp(1.6rem, 4.5vw, 2.25rem);
+
+  /* Layout */
+  --page-width: 44rem;      /* narrower = more editorial */
+  --text-width: 36rem;      /* max width of paragraphs */
+  --section-gap: 5rem;      /* space between sections */
+
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Dark theme colors (used automatically when the visitor's device is in dark mode) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111417;
+    --ink: #ebebe6;
+    --muted: #9ba3a6;
+    --line: #2a3033;
+    --accent: #9db9e6;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #111417;
+  --ink: #ebebe6;
+  --muted: #9ba3a6;
+  --line: #2a3033;
+  --accent: #9db9e6;
+  color-scheme: dark;
+}
+/* ===================== END DESIGN (below is structure) ===================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover { text-decoration-thickness: 2px; }
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.page {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: clamp(3rem, 10vh, 6.5rem) 1.5rem 3rem;
+}
+
+h1 {
+  font-size: var(--size-name);
+  line-height: .98;
+  letter-spacing: -.03em;
+  font-weight: 500;
+  margin: 0 0 .9rem;
+}
+
+.title {
+  font-size: 1.2rem;
+  color: var(--muted);
+  margin: 0 0 3rem;
+}
+
+.title a { color: inherit; }
+
+.statement {
+  font-size: var(--size-statement);
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  margin: 0;
+  max-width: var(--text-width);
+}
+
+section {
+  margin-top: var(--section-gap);
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 1.5rem;
+}
+
+p {
+  margin: 0 0 1.1rem;
+  max-width: var(--text-width);
+}
+
+.fine { font-size: 1rem; color: var(--muted); }
+
+.points, .pieces {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  max-width: var(--text-width);
+}
+
+.points { margin-top: 2rem; }
+
+.points li {
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.points li:last-child { border-bottom: 1px solid var(--line); }
+
+.points b {
+  display: block;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.points span {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.pieces { margin-bottom: 1rem; }
+
+.pieces li {
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.pieces li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.pieces a {
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.pieces p {
+  margin: .35rem 0 0;
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.mail { font-size: 1.5rem; }
+
+.elsewhere {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.5rem;
+  margin-top: 1.5rem;
+  font-size: 1.05rem;
+}
+
+footer {
+  margin-top: var(--section-gap);
+  font-size: .95rem;
+  color: var(--muted);
+}
