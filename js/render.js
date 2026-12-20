@@ -69,8 +69,24 @@ const RENDER = {
     }
   },
 
+  grid(section, el) {
+    if (section.intro) el.append(para(section.intro));
+    const grid = $("div", "grid");
+    (section.items || []).forEach((item) => {
+      const cell = $("div", "cell");
+      cell.append($("b", "", item.title), $("span", "", item.text));
+      grid.append(cell);
+    });
+    el.append(grid);
+  },
+
   text(section, el) {
     (section.paragraphs || []).forEach((text) => el.append(para(text)));
+    if (section.link) {
+      const p = $("p");
+      p.append(link(section.link.label, section.link.url));
+      el.append(p);
+    }
   },
 
   contact(section, el) {

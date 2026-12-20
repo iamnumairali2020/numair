@@ -1,7 +1,7 @@
 /* ======================= DESIGN (edit freely) ======================= */
 :root {
   /* Light theme colors */
-  --bg: #f9f0ff;        /* page background */
+  --bg: #f7f4fa;        /* page background */
   --ink: #14181c;       /* main text */
   --muted: #5c6468;     /* secondary text */
   --line: #d8d7d0;      /* thin divider lines */
@@ -48,9 +48,13 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+html,
+body {
+  background: var(--bg);
+}
+
 body {
   margin: 0;
-  background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: var(--size-body);
@@ -170,6 +174,34 @@ p {
   margin: .35rem 0 0;
   font-size: 1.05rem;
   color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+  margin: 0 0 1rem;
+}
+
+.grid .cell {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1.1rem 1.2rem;
+}
+
+.grid .cell:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+.grid b {
+  display: block;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: .3rem;
+}
+
+.grid span {
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.5;
 }
 
 .mail { font-size: 1.5rem; }
