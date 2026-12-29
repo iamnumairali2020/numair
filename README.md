@@ -8,14 +8,6 @@ Live Site: [numairali.com](https://numairali.com)
 
 A minimal, fast, and responsive personal website highlighting my background, current ventures, and ways to get in touch.
 
-## Tech Stack
-
-* **Frontend:** [e.g., Next.js / React / HTML & CSS]
-* **Styling:** [e.g., Tailwind CSS / Custom CSS]
-* **Deployment:** [e.g., Vercel / Cloudflare Pages / GitHub Pages]
-
-*(Update the stack above to match the tools you used.)*
-
 ## Local Development
 
 1. **Clone the repository:**
