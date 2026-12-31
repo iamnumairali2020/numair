@@ -9,9 +9,19 @@ const $ = (tag, cls, text) => {
 
 const safe = (url) => /^(https?:|mailto:|#)/.test(url) ? url : "#";
 
+const isExternal = (url) => /^https?:/i.test(url);
+
 const link = (label, url) => {
+  const href = safe(url);
   const a = $("a", "", label);
-  a.href = safe(url);
+  a.href = href;
+  if (isExternal(href)) {
+    a.className = "external";
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    const hint = $("span", "sr-only", " (opens in a new tab)");
+    a.append(hint);
+  }
   return a;
 };
 

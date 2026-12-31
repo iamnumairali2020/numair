@@ -22,8 +22,8 @@
 
 const SITE = {
   name: "Numair Ali",
-  tagline: "Founder of [Tezuro](https://tezuro.com/) · Data systems and analytics",
-  statement: "Enterprise-grade data infrastructure shouldn’t belong only to enterprises.",
+  tagline: "Founder, Tezuro · CS @ McMaster · Building data systems: Query engines, lakehouse, analytics",
+  statement: "I believe that enterprise-grade data infrastructure shouldn't belong only to enterprises.",
   footer: "© 2026 Numair Ali"
 };
 
@@ -34,7 +34,7 @@ const SECTIONS = [
     id: "tezuro",
     heading: "Tezuro",
     paragraphs: [
-      "Tezuro is the data platform I started in August 2025. You upload a file, and it profiles the data, cleans it, models it into tables you can query, and writes up what it finds, so a business gets enterprise-grade data work without needing a data team. I built it end to end: the lakehouse, the SQL engine and the web app."
+      "Most people and companies today struggle to turn their raw, messy data into something insightful without having to hire a data team. Tezuro completely automates that entire pipeline. You connect your data sources, describe what you need in plain language, and Tezuro completely builds a secure medallion architecture all the way from raw ingestion to finished gold tables. From there, you can ask questions directly from your data, build dashboards and scheduled reports inside Tezuro, or even connect your ready data straight to your favorite BI tool. Tezuro comes with full traceability for every change, ensuring no data is lost in the process."
     ],
     link: { label: "Visit tezuro.com", url: "https://tezuro.com/" }
   },
@@ -44,8 +44,8 @@ const SECTIONS = [
     id: "about",
     heading: "About",
     paragraphs: [
-      "I’m studying Computer Science at McMaster University in the Faculty of Engineering. Before Tezuro, I built and ran a digital media business that grew to 120,000 monthly impressions.",
-      "I like the parts of data work where the details matter: how a query gets planned, how a column gets its meaning, and why a number can be trusted."
+      "I’m currently studying Computer Science at McMaster University. I enjoy researching and learning the details of how data systems and query engines work, what the data means, and how we can build systems where results can be trusted.",
+      "I’m currently open to data and software engineering co-op roles. If you’re someone who works with messy business data, I’d love to connect!"
     ]
   },
 
@@ -53,16 +53,16 @@ const SECTIONS = [
     type: "articles",
     id: "writing",
     heading: "Writing",
-    intro: "I write about the ideas behind Tezuro: how data should be organized, and what it takes to make it useful.",
+    intro: "I write technical articles exploring data architecture, how data should be organized, and what it takes to make messy data useful and reliable.",
     items: [
       {
         title: "Beyond Bronze, Silver, and Gold",
-        url: "https://medium.com/@numairali",
+        url: "https://numairali.medium.com/beyond-bronze-silver-and-gold-reinventing-the-medallion-architecture-for-ai-powered-analytics-bd2596269b3a?sharedUserId=numairali",
         text: "Where the medallion architecture falls short, and what comes next."
       },
       {
         title: "Going Beyond Lineage",
-        url: "https://medium.com/@numairali",
+        url: "https://numairali.medium.com/going-beyond-lineage-transformational-metadata-answers-why-54b4714ddc03?sharedUserId=numairali",
         text: "Why knowing where data came from isn’t the same as knowing what it means."
       }
     ],
@@ -73,13 +73,24 @@ const SECTIONS = [
     type: "grid",
     id: "expertise",
     heading: "What I work on",
-    intro: "Most of my work sits where storage, query engines and analytics meet.",
+    intro: "I enjoy working across the entire data-stack, this includes database internals and distributed platforms to statistical analysis and building Tezuro.",
     items: [
-      { title: "Query engines", text: "How a SQL statement becomes an executable plan: parsing, binding, type resolution and logical planning. I built Tezuro’s engine on Spark." },
-      { title: "Lakehouse architecture", text: "Open table formats, layered storage and the metadata that keeps data trustworthy. Tezuro runs on Apache Iceberg and S3." },
-      { title: "Lineage and semantics", text: "Dependency graphs that know how tables join and filter, and classification that works out what each column means." },
-      { title: "Statistical insight", text: "Trend, anomaly, forecast and correlation analysis, with ranking and multiple-testing control so a few real signals rise above the noise." },
-      { title: "Analytics for decisions", text: "Experiments, web analytics and dashboards that turn data into a business decision." }
+      {
+        title: "Database systems & query engines",
+        text: "How SQL turns into execution: relational algebra, parsing, binding, logical/physical planning, optimization, indexing, concurrency control, and columnar vectorized execution."
+      },
+      {
+        title: "Modern data engineering",
+        text: "Distributed platforms built on PostgreSQL, Spark, Kafka, Airflow, dbt, Parquet, Apache Iceberg, and AWS (S3, IAM) and knowing when and why each tool fits."
+      },
+      {
+        title: "Analytics & statistics",
+        text: "Descriptive and inferential statistics, hypothesis testing, A/B experimentation, causal inference, cohort analysis, and dimensional modeling to deeply understand signals in data separately from noise."
+      },
+      {
+        title: "Product & leadership",
+        text: "Product strategy, market research, pricing, financial literacy, customer development, and technical communication—turning engineering work into a viable business."
+      }
     ]
   },
 
@@ -87,11 +98,13 @@ const SECTIONS = [
     type: "contact",
     id: "contact",
     heading: "Contact",
-    text: "For conversations about Tezuro, partnerships, or data.",
+    text: "I'm open to partnerships, providing early access to Tezuro, or even a coffee-chat about where data is going!",
     email: "numairali@tezuro.com",
     links: [
-      { label: "LinkedIn", url: "https://www.linkedin.com/in/alinumair" },
       { label: "Medium", url: "https://medium.com/@numairali" },
+      { label: "LinkedIn", url: "https://www.linkedin.com/in/alinumair" },
+      { label: "GitLab", url: "https://gitlab.com/iamnumairali2020/" },
+      { label: "GitHub", url: "https://github.com/iamnumairali2020" },
       { label: "Tezuro", url: "https://tezuro.com/" }
     ]
   }
